@@ -1,0 +1,18 @@
+# Compiled executable files
+*.exe
+*.o
+*.out
+
+# Generated project data
+centres.dat
+inventory.dat
+distribution.dat
+transfers.dat
+
+# Temporary files
+*.tmp
+*.bak
+
+# IDE files
+*.layout
+*.depend
